@@ -1,6 +1,6 @@
 /**
  * SITE MODE SWITCH
- * false = "Portfolio + Technical Notes" (safe to share on a CV / LinkedIn while job hunting):
+ * false = "Portfolio" (safe to share on a CV / LinkedIn while job hunting):
  *         Services page, availability, and "hire me" sections are hidden.
  * true  = freelance mode: Services page, availability, and project call-to-actions are shown.
  */
@@ -23,10 +23,10 @@ export const showPhoto = true;
 
 export const siteConfig = {
   name: 'Ravi Prakash',
-  role: 'Software & Cloud Solutions Engineer',
+  role: 'Software & Cloud Engineer',
   headline: 'ASP.NET Core · Microservices · Docker · Kubernetes · Google Cloud',
   brand: 'Ravi Prakash',
-  seoTitle: 'Ravi Prakash | Software & Cloud Solutions Engineer · Code to Cloud',
+  seoTitle: 'Ravi Prakash | Software & Cloud Engineer · Code to Cloud',
   jobTitle: 'Senior Software Engineer',
   image: showPhoto ? '/images/ravi-prakash-portrait-navy-balanced.png' : '/images/ravi-prakash.jpg',
   knowsAbout: [
@@ -60,7 +60,7 @@ export const siteConfig = {
     'Angular',
   ],
   description:
-    'Ravi Prakash, Software & Cloud Solutions Engineer (7+ years): ASP.NET Core, Angular, Python, microservices, Docker, Kubernetes, GCP, and AWS.',
+    'Ravi Prakash, Software & Cloud Engineer (7+ years): ASP.NET Core, Angular, Python, microservices, Docker, Kubernetes, GCP, and AWS.',
   url: 'https://raviprakash.dev',
   email: 'raviprakash.mailbox@gmail.com',
   phone: '+91-8860711226',
@@ -72,13 +72,12 @@ export const siteConfig = {
   social: {
     github: 'https://github.com/byraviprakash',
     linkedin: 'https://www.linkedin.com/in/ravi-prakash-4893a529',
-    devopsNotes: 'https://github.com/byraviprakash/devops-notes',
   },
 };
 
 export const homeHero = {
   kicker: siteConfig.remote,
-  title: 'Software & Cloud Solutions Engineer',
+  title: 'Software & Cloud Engineer',
   subtitle: 'Engineering Scalable Systems from Code to Cloud.',
   lead:
     'I build and ship modern backend APIs, web applications, and cloud deployments using ASP.NET Core, Angular, Python, Docker, Kubernetes, and Google Cloud—currently at Pure Software (Happiest Minds) working on a 7-microservice platform for client S&P Global Mobility processing 3M+ records.',
@@ -107,7 +106,6 @@ export const coreStack = [
 export const navigation = [
   { label: 'Experience', href: '/experience/' },
   { label: 'Recognition', href: '/recognition/' },
-  { label: 'Articles', href: '/blog/' },
   { label: 'About', href: '/about/' },
   { label: 'Services', href: '/services/', freelanceOnly: true },
 ].filter((item) => freelanceMode || !item.freelanceOnly);
@@ -297,20 +295,6 @@ export const recognitions: RecognitionItem[] = [
       'Google Cloud: GKE, Cloud Pub/Sub, Cloud SQL, Cloud Storage, Cloud Functions, Artifact Registry',
       'AWS working knowledge: EC2, S3, RDS, Lambda',
       'Observability & automation: OpenTelemetry, GitHub Actions, GitLab CI, Linux',
-    ],
-  },
-  {
-    id: 'open-knowledge-writing',
-    title: 'Technical Writing & Open DevOps Notes',
-    issuer: 'raviprakash.dev · GitHub (devops-notes)',
-    period: 'Ongoing',
-    category: 'Cloud & DevOps',
-    context: 'Architecture Guides & Production Playbooks',
-    details:
-      'Publishing practical, field-tested walkthroughs on distributed transactions (Saga pattern in ASP.NET Core), Kubernetes learning paths, Docker fundamentals, and backend language comparisons.',
-    highlights: [
-      'Public engineering repository at github.com/byraviprakash/devops-notes',
-      'Deep-dive guides written from production lessons learned',
     ],
   },
   {

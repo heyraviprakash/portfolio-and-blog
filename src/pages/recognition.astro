@@ -6,8 +6,8 @@ import { recognitions, siteConfig } from '../config/site';
 const categories = ['All', ...new Set(recognitions.map((r) => r.category))];
 ---
 <BaseLayout
-  title="Recognition & Awards — Software & Cloud Solutions Engineer"
-  description="Delivery recognition, zero-downtime milestones, cloud competencies, and academic credentials of Ravi Prakash, Software & Cloud Solutions Engineer."
+  title="Recognition & Awards — Software & Cloud Engineer"
+  description="Delivery recognition, zero-downtime milestones, cloud competencies, and academic credentials of Ravi Prakash, Software & Cloud Engineer."
   profilePage={true}
   breadcrumbs={[{ name: 'Home', path: '/' }, { name: 'Recognition', path: '/recognition/' }]}
   schema={[
@@ -77,7 +77,7 @@ const categories = ['All', ...new Set(recognitions.map((r) => r.category))];
     <div class="hero-actions">
       <a class="button button-primary" href="/experience/">Full experience <span aria-hidden="true">→</span></a>
       <a class="button button-secondary" href="/contact/">Contact me</a>
-      <a class="button button-ghost" href={siteConfig.social.devopsNotes} target="_blank" rel="noreferrer">DevOps notes ↗</a>
+      <a class="button button-ghost" href={siteConfig.social.github} target="_blank" rel="noreferrer">GitHub ↗</a>
     </div>
   </section>
 

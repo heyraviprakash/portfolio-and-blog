@@ -7,11 +7,11 @@ import { siteConfig, freelanceMode, showEmail, showPhone } from '../config/site'
 const subject = encodeURIComponent(freelanceMode ? 'Job opportunity / project enquiry' : 'Job opportunity');
 ---
 <BaseLayout
-  title="Contact — Software & Cloud Solutions Engineer"
+  title="Contact — Software & Cloud Engineer"
   description={
     freelanceMode
-      ? 'Contact Ravi Prakash, Software & Cloud Solutions Engineer, about a full-time role or a .NET, Docker, Kubernetes, or Google Cloud project.'
-      : 'Contact Ravi Prakash, Software & Cloud Solutions Engineer open to full-time roles in India or fully remote with international teams.'
+      ? 'Contact Ravi Prakash, Software & Cloud Engineer, about a full-time role or a .NET, Docker, Kubernetes, or Google Cloud project.'
+      : 'Contact Ravi Prakash, Software & Cloud Engineer open to full-time roles in India or fully remote with international teams.'
   }
   breadcrumbs={[{ name: 'Home', path: '/' }, { name: 'Contact', path: '/contact/' }]}
   schema={[
@@ -27,13 +27,13 @@ const subject = encodeURIComponent(freelanceMode ? 'Job opportunity / project en
     <PageIntro
       eyebrow="Contact"
       title="Let's talk."
-      description="Open to full-time Software & Cloud Solutions Engineer roles and selected remote projects. Send a short note and I will reply within one business day."
+      description="Open to full-time Software & Cloud Engineer roles and selected remote projects. Send a short note and I will reply within one business day."
     />
   ) : (
     <PageIntro
       eyebrow="Contact"
       title="Let's connect."
-      description="Open to full-time Software & Cloud Solutions Engineer roles in India or fully remote with international teams. Feel free to reach out for opportunities or technical discussions."
+      description="Open to full-time Software & Cloud Engineer roles in India or fully remote with international teams. Feel free to reach out for opportunities or technical discussions."
     />
   )}
 

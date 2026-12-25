@@ -45,7 +45,7 @@ export function buildJsonLd({
     name: siteConfig.name,
     givenName: 'Ravi',
     familyName: 'Prakash',
-    alternateName: ['byraviprakash', 'Ravi Prakash Software & Cloud Solutions Engineer'],
+    alternateName: ['byraviprakash', 'Ravi Prakash Software & Cloud Engineer'],
     identifier: 'byraviprakash',
     jobTitle: siteConfig.role,
     description: siteConfig.description,
@@ -78,7 +78,7 @@ export function buildJsonLd({
     })),
     award: recognitions.slice(0, 3).map((rec) => `${rec.title} — ${rec.issuer}`),
     knowsAbout: siteConfig.knowsAbout,
-    sameAs: [siteConfig.social.github, siteConfig.social.linkedin, siteConfig.social.devopsNotes],
+    sameAs: [siteConfig.social.github, siteConfig.social.linkedin],
   };
 
   const websiteSchema = {
@@ -86,7 +86,7 @@ export function buildJsonLd({
     '@id': websiteId,
     url: siteUrl.href,
     name: siteConfig.brand,
-    alternateName: ['Ravi Prakash, Software & Cloud Solutions Engineer'],
+    alternateName: ['Ravi Prakash, Software & Cloud Engineer'],
     author: { '@id': personId },
     inLanguage: 'en',
   };

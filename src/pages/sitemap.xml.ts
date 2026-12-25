@@ -1,17 +1,14 @@
 /**
  * /sitemap.xml — lists every public page and profile image so Google Search & Google Images can index them.
- * Built automatically at build time; new articles are added without any extra work.
  */
 import type { APIRoute } from 'astro';
 import { freelanceMode, siteConfig, showPhoto } from '../config/site';
-import { getPublishedPosts, getPostUrl, getCategoryUrl, getTagUrl } from '../lib/posts';
 
 const escapeXml = (str: string) =>
   str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&apos;');
 
 export const GET: APIRoute = async ({ site }) => {
   const base = site ?? new URL(siteConfig.url);
-  const posts = await getPublishedPosts();
   const today = new Date().toISOString().slice(0, 10);
   const portraitUrl = showPhoto ? new URL('/images/ravi-prakash-portrait-navy-balanced.png', base).href : undefined;
 
@@ -21,26 +18,7 @@ export const GET: APIRoute = async ({ site }) => {
     { path: '/recognition/', lastmod: today, changefreq: 'monthly', priority: '0.8' },
     { path: '/about/', lastmod: today, changefreq: 'monthly', priority: '0.8', withPortrait: true },
     ...(freelanceMode ? [{ path: '/services/', lastmod: today, changefreq: 'monthly', priority: '0.7' }] : []),
-    { path: '/blog/', lastmod: today, changefreq: 'weekly', priority: '0.8' },
     { path: '/contact/', lastmod: today, changefreq: 'yearly', priority: '0.6' },
-    ...posts.map((post) => ({
-      path: getPostUrl(post),
-      lastmod: (post.data.updatedDate ?? post.data.pubDate).toISOString().slice(0, 10),
-      changefreq: 'monthly',
-      priority: '0.7',
-    })),
-    ...[...new Set(posts.map((p) => p.data.category))].map((c) => ({
-      path: getCategoryUrl(c),
-      lastmod: today,
-      changefreq: 'monthly',
-      priority: '0.4',
-    })),
-    ...[...new Set(posts.flatMap((p) => p.data.tags))].map((t) => ({
-      path: getTagUrl(t),
-      lastmod: today,
-      changefreq: 'monthly',
-      priority: '0.3',
-    })),
   ];
 
   const urls = pages

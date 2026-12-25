@@ -14,11 +14,9 @@ import { siteConfig, showEmail } from '../config/site';
     <div class="footer-links">
       <a href="/experience/">Experience</a>
       <a href="/recognition/">Recognition</a>
-      <a href="/blog/">Articles</a>
       <a href={siteConfig.social.github} target="_blank" rel="me noreferrer">GitHub</a>
       <a href={siteConfig.social.linkedin} target="_blank" rel="me noreferrer">LinkedIn</a>
       <a href="/sitemap.xml">Sitemap</a>
-      <a href="/rss.xml">RSS</a>
       {showEmail && <a href={`mailto:${siteConfig.email}`} rel="me">Email</a>}
     </div>
     <div class="theme-switch" role="group" aria-label="Color theme">

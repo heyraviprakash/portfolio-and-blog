@@ -31,11 +31,10 @@
 .button-ghost:hover { color: var(--ink); border-color: var(--line-strong); background: var(--surface); }
 
 /* Links */
-.text-link, .read-link { display: inline-flex; align-items: center; gap: 4px; color: var(--accent); font-size: var(--fs-small); font-weight: 600; white-space: nowrap; }
-.text-link:hover, .read-link:hover { color: var(--accent-strong); }
-.text-link span, .read-link span { display: inline-block; transition: transform var(--speed-fast) var(--ease); }
-.text-link:hover span, .read-link:hover span { transform: translateX(3px); }
-.back-link { display: inline-block; margin-bottom: 32px; color: var(--muted); font-size: var(--fs-small); font-weight: 500; }
+.text-link { display: inline-flex; align-items: center; gap: 4px; color: var(--accent); font-size: var(--fs-small); font-weight: 600; white-space: nowrap; }
+.text-link:hover { color: var(--accent-strong); }
+.text-link span { display: inline-block; transition: transform var(--speed-fast) var(--ease); }
+.text-link:hover span { transform: translateX(3px); }
 
 /* Labels & metadata */
 .eyebrow { display: flex; align-items: center; gap: 8px; margin: 0 0 12px; color: var(--accent); font-size: var(--fs-small); font-weight: 600; letter-spacing: 0.01em; }
@@ -44,10 +43,6 @@
 .meta-inline .meta-accent { color: var(--accent); font-weight: 600; }
 .meta-sep { color: var(--faint); user-select: none; }
 .meta-muted { font-size: 12.5px; color: var(--muted); }
-
-.tag-list { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; }
-.tag-list span, .tag-list a { color: var(--muted); font-size: var(--fs-small); font-weight: 500; padding: 2px 0; border-bottom: 1px solid transparent; transition: color var(--speed-fast) ease, border-color var(--speed-fast) ease; }
-.tag-list a:hover { color: var(--accent); border-bottom-color: var(--accent); }
 
 /* Segmented tabs */
 .segmented-bar { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px; padding: 4px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--surface-2); }
@@ -63,29 +58,29 @@
 .section-sub { margin: 6px 0 0; color: var(--muted); font-size: var(--fs-body); max-width: 640px; }
 
 /* Cards & lists */
-.card, .service-card, .article-card, .skill-card, .stat-item, .current-role-card, .timeline-content,
-.education-card, .contact-panel > div, .content-panel, .post-nav a, .empty-state, .availability-panel,
+.card, .service-card, .skill-card, .stat-item, .current-role-card, .timeline-content,
+.education-card, .contact-panel > div, .content-panel, .availability-panel,
 .process-grid li, .recognition-card {
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: var(--surface);
   transition: border-color var(--speed-fast) ease, transform var(--speed) var(--ease), box-shadow var(--speed) ease;
 }
-.service-card:hover, .article-card:hover, .skill-card:hover, .stat-item:hover, .education-card:hover,
-.timeline-content:hover, .contact-panel > div:hover, .post-nav a:hover, .recognition-card:hover {
+.service-card:hover, .skill-card:hover, .stat-item:hover, .education-card:hover,
+.timeline-content:hover, .contact-panel > div:hover, .recognition-card:hover {
   border-color: var(--line-strong);
   transform: translateY(-2px);
   box-shadow: var(--shadow-hover);
 }
-.service-card h3, .article-card h3, .skill-card h3, .role-heading h3, .role-heading h2, .timeline-content h2,
+.service-card h3, .skill-card h3, .role-heading h3, .role-heading h2, .timeline-content h2,
 .contact-panel h2, .education-card h3, .availability-summary h3, .process-grid h3, .recognition-card h3 {
   font-size: var(--fs-card);
   font-weight: 700;
   line-height: 1.35;
   letter-spacing: -0.015em;
 }
-.service-card p, .article-card p, .contact-panel p, .education-card p, .availability-summary p,
-.process-grid p, .empty-state p, .recognition-card p { color: var(--muted); font-size: var(--fs-body); line-height: 1.65; }
+.service-card p, .contact-panel p, .education-card p, .availability-summary p,
+.process-grid p, .recognition-card p { color: var(--muted); font-size: var(--fs-body); line-height: 1.65; }
 .service-card ul, .current-role-card ul, .timeline-content ul, .enquiry-list, .recognition-list { margin: 16px 0 0; padding-left: 18px; color: var(--text); font-size: var(--fs-body); line-height: 1.65; }
 .current-role-card li, .timeline-content li, .recognition-list li { margin: 6px 0; padding-left: 2px; }
 li::marker { color: var(--accent); }

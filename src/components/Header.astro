@@ -11,11 +11,7 @@ const currentPath = Astro.url.pathname;
     {navigation.map((item) => (
       <a
         href={item.href}
-        class:list={{
-          active:
-            currentPath === item.href ||
-            (item.href === '/blog/' && currentPath.startsWith('/blog/')),
-        }}
+        class:list={{ active: currentPath === item.href }}
       >
         {item.label}
       </a>
